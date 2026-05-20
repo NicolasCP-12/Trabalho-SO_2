@@ -1,0 +1,46 @@
+=== LOG DO AEROPORTO ===
+Início: 2026-05-21 00:09:06.742886
+
+[2026-05-21 00:09:06.743] SISTEMA_INICIADO: Configuração: 3 portões, 4 agentes
+[2026-05-21 00:09:06.911] SERVIDOR_INICIADO: Portões: 3, Agentes: 4
+[2026-05-21 00:09:07.761] SIMULACAO_INICIADA: Total passageiros: 10
+[2026-05-21 00:09:07.762] CENARIO: ALTA DEMANDA - Surto de passageiros simultâneos
+2026-05-21 00:09:07 | CHEGADA | Passageiro 4 | Prioridade: alta
+2026-05-21 00:09:07 | CHEGADA | Passageiro 3 | Prioridade: media
+2026-05-21 00:09:07 | CHEGADA | Passageiro 8 | Prioridade: media
+2026-05-21 00:09:08 | CHEGADA | Passageiro 1 | Prioridade: baixa
+2026-05-21 00:09:08 | CHEGADA | Passageiro 9 | Prioridade: alta
+2026-05-21 00:09:08 | EMBARQUE | Passageiro 4 (alta) | Portão 0 | Agente 0 | Espera: 0.11s | Duração: 1.45s
+2026-05-21 00:09:08 | EMBARQUE | Passageiro 3 (media) | Portão 0 | Agente 0 | Espera: 0.10s | Duração: 2.03s
+2026-05-21 00:09:08 | EMBARQUE | Passageiro 1 (baixa) | Portão 0 | Agente 0 | Espera: 0.09s | Duração: 5.91s
+2026-05-21 00:09:08 | EMBARQUE | Passageiro 8 (media) | Portão 0 | Agente 0 | Espera: 0.11s | Duração: 2.26s
+2026-05-21 00:09:08 | EMBARQUE | Passageiro 9 (alta) | Portão 0 | Agente 0 | Espera: 0.10s | Duração: 1.85s
+2026-05-21 00:09:09 | FIM_EMBARQUE | Passageiro 4 (alta) | Duração: 1.45s
+2026-05-21 00:09:10 | FIM_EMBARQUE | Passageiro 9 (alta) | Duração: 1.85s
+2026-05-21 00:09:10 | CHEGADA | Passageiro 2 | Prioridade: media
+2026-05-21 00:09:10 | FIM_EMBARQUE | Passageiro 3 (media) | Duração: 2.03s
+2026-05-21 00:09:10 | EMBARQUE | Passageiro 2 (media) | Portão 0 | Agente 0 | Espera: 0.09s | Duração: 2.70s
+2026-05-21 00:09:10 | FIM_EMBARQUE | Passageiro 8 (media) | Duração: 2.26s
+2026-05-21 00:09:11 | CHEGADA | Passageiro 5 | Prioridade: media
+2026-05-21 00:09:11 | EMBARQUE | Passageiro 5 (media) | Portão 0 | Agente 0 | Espera: 0.08s | Duração: 2.13s
+2026-05-21 00:09:12 | FIM_EMBARQUE | Passageiro 2 (media) | Duração: 2.70s
+2026-05-21 00:09:13 | CHEGADA | Passageiro 7 | Prioridade: baixa
+2026-05-21 00:09:13 | EMBARQUE | Passageiro 7 (baixa) | Portão 0 | Agente 0 | Espera: 0.09s | Duração: 5.10s
+2026-05-21 00:09:13 | FIM_EMBARQUE | Passageiro 5 (media) | Duração: 2.13s
+2026-05-21 00:09:14 | FIM_EMBARQUE | Passageiro 1 (baixa) | Duração: 5.91s
+2026-05-21 00:09:14 | CHEGADA | Passageiro 10 | Prioridade: media
+2026-05-21 00:09:14 | EMBARQUE | Passageiro 10 (media) | Portão 0 | Agente 0 | Espera: 0.08s | Duração: 3.91s
+[2026-05-21 00:09:15.883] AGUARDANDO: Aguardando 10 passageiros...
+2026-05-21 00:09:16 | CHEGADA | Passageiro 6 | Prioridade: baixa
+2026-05-21 00:09:16 | EMBARQUE | Passageiro 6 (baixa) | Portão 0 | Agente 0 | Espera: 0.09s | Duração: 4.34s
+2026-05-21 00:09:18 | FIM_EMBARQUE | Passageiro 10 (media) | Duração: 3.91s
+2026-05-21 00:09:18 | FIM_EMBARQUE | Passageiro 7 (baixa) | Duração: 5.10s
+2026-05-21 00:09:20 | FIM_EMBARQUE | Passageiro 6 (baixa) | Duração: 4.34s
+[2026-05-21 00:09:28.622] SISTEMA_FINALIZADO: Todos os passageiros processados
+
+=== ESTATÍSTICAS FINAIS ===
+Total passageiros criados: 10
+Chegadas registadas: 10
+Embarques registados: 10
+✅ TODOS os passageiros foram registados com sucesso!
+==================================================
